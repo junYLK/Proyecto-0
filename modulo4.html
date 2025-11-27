@@ -1,0 +1,728 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Phishing y Engaños Digitales | CiberEscudo</title>
+  <link rel="stylesheet" href="modulo4.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Poppins:wght@600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+  <header class="header">
+    <nav class="nav container">
+      <a class="logo" href="index.html">
+        <i class="fas fa-shield-alt"></i>
+        Ciber<span>Escudo</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html#sobre">Planteamiento</a></li>
+        <li><a href="index.html#modulos">Módulos</a></li>
+        <li><a href="index.html#evaluacion">Evaluación</a></li>
+      </ul>
+      <button class="menu-btn">
+        <i class="fas fa-bars"></i>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero-modulo container">
+      <div class="hero-modulo-text">
+        <h1>Phishing y Engaños Digitales</h1>
+        <p>Aprende a identificar intentos de estafa y fortalece la seguridad de tus cuentas con mecanismos de autenticación robustos.</p>
+        <div class="modulo-meta">
+          <div class="meta-item">
+            <i class="fas fa-clock"></i>
+            <span>Duración: 25 min</span>
+          </div>
+          <div class="meta-item">
+            <i class="fas fa-database"></i>
+            <span>Nivel: Intermedio</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero-modulo-img">
+        <img src="https://images.pexels.com/photos/60504/security-protection-anti-virus-software-60504.jpeg" alt="Phishing y Engaños Digitales" />
+      </div>
+    </section>
+
+    <section class="modulo-content container">
+      <div class="content-nav">
+        <h3>Contenido del Módulo</h3>
+        <ul>
+          <li><a href="#introduccion" class="nav-link active">Introducción</a></li>
+          <li><a href="#ingenieria-social" class="nav-link">Ingeniería Social</a></li>
+          <li><a href="#identificacion" class="nav-link">Identificación de Fraudes</a></li>
+          <li><a href="#autenticacion" class="nav-link">Autenticación Segura</a></li>
+          <li><a href="#video-apoyo" class="nav-link">Video de Apoyo</a></li>
+          <li><a href="#evaluacion-modulo" class="nav-link">Evaluación</a></li>
+        </ul>
+      </div>
+
+      <div class="content-main">
+        <article id="introduccion" class="content-section">
+          <h2><i class="fas fa-fish"></i> Introducción al Phishing</h2>
+          <p>A diferencia de los virus que atacan directamente a las máquinas, el phishing y los engaños digitales atacan a las personas. Los delincuentes saben que es más fácil engañar a un humano para que entregue su contraseña que romper un sistema de seguridad complejo.</p>
+          
+          <div class="info-card">
+            <div class="info-icon">
+              <i class="fas fa-exclamation-triangle"></i>
+            </div>
+            <div class="info-content">
+              <h4>¿Por qué es tan efectivo el phishing?</h4>
+              <p>Los ataques de phishing tienen éxito porque explotan la psicología humana. Los estafadores utilizan técnicas de manipulación emocional para que las personas actúen sin pensar, haciendo clic en enlaces maliciosos o compartiendo información sensible.</p>
+            </div>
+          </div>
+          
+          <div class="conceptos-grid">
+            <div class="concepto-card">
+              <div class="concepto-icon phishing">
+                <i class="fas fa-hook"></i>
+              </div>
+              <h3>Phishing</h3>
+              <p>Es una técnica de ingeniería social que busca obtener información confidencial haciéndose pasar por una entidad confiable.</p>
+              <ul class="concepto-ejemplos">
+                <li>Correos falsos de bancos</li>
+                <li>Mensajes de redes sociales</li>
+                <li>Llamadas telefónicas fraudulentas</li>
+              </ul>
+            </div>
+
+            <div class="concepto-card">
+              <div class="concepto-icon engaño">
+                <i class="fas fa-mask"></i>
+              </div>
+              <h3>Engaño Digital</h3>
+              <p>Cualquier estrategia diseñada para manipular a los usuarios y obtener acceso a sus sistemas o información personal.</p>
+              <ul class="concepto-ejemplos">
+                <li>Falsas ofertas de trabajo</li>
+                <li>Premios y sorteos falsos</li>
+                <li>Extorsiones y amenazas</li>
+              </ul>
+            </div>
+          </div>
+        </article>
+
+        <article id="ingenieria-social" class="content-section">
+          <h2><i class="fas fa-brain"></i> Técnicas de Ingeniería Social</h2>
+          <p>La ingeniería social es el arte de manipular a las personas para que realicen acciones o divulguen información confidencial. No es un hackeo técnico, es un "hackeo mental" que juega con las emociones para nublar el juicio.</p>
+          
+          <div class="tecnicas-container">
+            <div class="tecnica-categoria">
+              <h3><i class="fas fa-bolt"></i> Principales Técnicas de Manipulación</h3>
+              
+              <div class="tecnica-grid">
+                <div class="tecnica-item">
+                  <div class="tecnica-header">
+                    <i class="fas fa-clock"></i>
+                    <h4>Urgencia y Miedo</h4>
+                  </div>
+                  <p>El atacante crea una situación de emergencia que requiere acción inmediata, limitando el tiempo para pensar racionalmente.</p>
+                  <div class="tecnica-ejemplo">
+                    <h5>Ejemplo:</h5>
+                    <p>"Su cuenta bancaria será bloqueada en 1 hora si no verifica sus datos aquí". El miedo hace que actuemos rápido y sin pensar.</p>
+                  </div>
+                  <div class="tecnica-estadistica">
+                    <span class="estadistica-tag">65%</span>
+                    <span class="estadistica-text">de ataques exitosos</span>
+                  </div>
+                </div>
+
+                <div class="tecnica-item">
+                  <div class="tecnica-header">
+                    <i class="fas fa-crown"></i>
+                    <h4>Autoridad</h4>
+                  </div>
+                  <p>Se hacen pasar por alguien importante o de confianza para generar obediencia y reducir las sospechas.</p>
+                  <div class="tecnica-ejemplo">
+                    <h5>Ejemplo:</h5>
+                    <p>Un correo que parece venir del Director General pidiendo una transferencia urgente o del soporte técnico solicitando acceso.</p>
+                  </div>
+                  <div class="tecnica-estadistica">
+                    <span class="estadistica-tag">45%</span>
+                    <span class="estadistica-text">de ataques corporativos</span>
+                  </div>
+                </div>
+
+                <div class="tecnica-item">
+                  <div class="tecnica-header">
+                    <i class="fas fa-gift"></i>
+                    <h4>Curiosidad u Oportunidad</h4>
+                  </div>
+                  <p>Ofrecen premios, descuentos increíbles o noticias impactantes para generar interés y hacer clic sin precaución.</p>
+                  <div class="tecnica-ejemplo">
+                    <h5>Ejemplo:</h5>
+                    <p>"¡Felicidades! Ganaste un iPhone. Reclámalo aquí" o "Mira las fotos de la fiesta de la empresa".</p>
+                  </div>
+                  <div class="tecnica-estadistica">
+                    <span class="estadistica-tag">30%</span>
+                    <span class="estadistica-text">en redes sociales</span>
+                  </div>
+                </div>
+
+                <div class="tecnica-item">
+                  <div class="tecnica-header">
+                    <i class="fas fa-handshake"></i>
+                    <h4>Confianza y Familiaridad</h4>
+                  </div>
+                  <p>Utilizan información personal o se hacen pasar por contactos conocidos para generar una falsa sensación de seguridad.</p>
+                  <div class="tecnica-ejemplo">
+                    <h5>Ejemplo:</h5>
+                    <p>Un mensaje que parece venir de un colega pidiendo ayuda con un archivo o un enlace que parece de un servicio que usas frecuentemente.</p>
+                  </div>
+                  <div class="tecnica-estadistica">
+                    <span class="estadistica-tag">55%</span>
+                    <span class="estadistica-text">en entornos laborales</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="psicologia-container">
+            <h3><i class="fas fa-user-injured"></i> ¿Qué intentan provocar en usted?</h3>
+            <div class="psicologia-grid">
+              <div class="psicologia-card">
+                <div class="psicologia-icon">
+                  <i class="fas fa-heartbeat"></i>
+                </div>
+                <h4>Respuesta Emocional</h4>
+                <p>Buscan generar emociones intensas (miedo, curiosidad, urgencia) que anulen el pensamiento racional y crítico.</p>
+              </div>
+              
+              <div class="psicologia-card">
+                <div class="psicologia-icon">
+                  <i class="fas fa-question-circle"></i>
+                </div>
+                <h4>Reducción de la Desconfianza</h4>
+                <p>Utilizan elementos que parecen legítimos (logos, nombres conocidos) para reducir las sospechas naturales.</p>
+              </div>
+              
+              <div class="psicologia-card">
+                <div class="psicologia-icon">
+                  <i class="fas fa-running"></i>
+                </div>
+                <h4>Acción Impulsiva</h4>
+                <p>Crean escenarios que requieren acción inmediata, evitando que analices la situación con calma.</p>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article id="identificacion" class="content-section">
+          <h2><i class="fas fa-search"></i> Cómo Identificar Correos, Mensajes o Sitios Falsos</h2>
+          <p>Para detectar un fraude, debes convertirte en un auditor de tus propios mensajes. Busca siempre estas señales de alerta antes de hacer clic.</p>
+          
+          <div class="identificacion-container">
+            <div class="identificacion-categoria">
+              <h3><i class="fas fa-envelope"></i> Señales de Alerta en Correos Electrónicos</h3>
+              
+              <div class="señales-grid">
+                <div class="señal-item">
+                  <div class="señal-header">
+                    <i class="fas fa-user-check"></i>
+                    <h4>El Remitente</h4>
+                  </div>
+                  <p>Revise la dirección de correo exacta, no solo el nombre que muestra.</p>
+                  <div class="señal-ejemplo">
+                    <div class="ejemplo-malo">
+                      <strong>Ejemplo Sospechoso:</strong>
+                      <p>Nombre: "Soporte Microsoft"<br>Dirección: juan.perez123@gmail.com o soporte@micr0soft-verify.com</p>
+                    </div>
+                    <div class="ejemplo-bueno">
+                      <strong>Ejemplo Legítimo:</strong>
+                      <p>Nombre: "Microsoft Support"<br>Dirección: support@microsoft.com</p>
+                    </div>
+                  </div>
+                  <div class="señal-consejo">
+                    <i class="fas fa-lightbulb"></i>
+                    <p>Las empresas serias usan sus propios dominios oficiales, no servicios de correo gratuitos.</p>
+                  </div>
+                </div>
+
+                <div class="señal-item">
+                  <div class="señal-header">
+                    <i class="fas fa-link"></i>
+                    <h4>Los Enlaces</h4>
+                  </div>
+                  <p>Nunca hagas clic a ciegas. Pasa el cursor sobre el botón o enlace sin hacer clic para ver la dirección real.</p>
+                  <div class="señal-ejemplo">
+                    <div class="ejemplo-malo">
+                      <strong>Ejemplo Sospechoso:</strong>
+                      <p>El botón dice "Ir a mi Banco", pero la dirección real es: www.actualiza-datos-banco-x.net</p>
+                    </div>
+                    <div class="ejemplo-bueno">
+                      <strong>Ejemplo Legítimo:</strong>
+                      <p>El enlace muestra y dirige a: www.bancorealoficial.com</p>
+                    </div>
+                  </div>
+                  <div class="señal-consejo">
+                    <i class="fas fa-lightbulb"></i>
+                    <p>Si la dirección es extraña, muy larga o con errores ortográficos, no entres.</p>
+                  </div>
+                </div>
+
+                <div class="señal-item">
+                  <div class="señal-header">
+                    <i class="fas fa-font"></i>
+                    <h4>La Redacción</h4>
+                  </div>
+                  <p>Los bancos y servicios profesionales rara vez cometen errores ortográficos graves o usan lenguaje informal.</p>
+                  <div class="señal-ejemplo">
+                    <div class="ejemplo-malo">
+                      <strong>Ejemplo Sospechoso:</strong>
+                      <p>"Estimado cliente, su cuenta a sido suspendida. Haga click aqui para reactivarla urgente."</p>
+                    </div>
+                    <div class="ejemplo-bueno">
+                      <strong>Ejemplo Legítimo:</strong>
+                      <p>"Estimado Juan Pérez, hemos detectado actividad inusual en su cuenta. Por favor, verifique su información."</p>
+                    </div>
+                  </div>
+                  <div class="señal-consejo">
+                    <i class="fas fa-lightbulb"></i>
+                    <p>Desconfía de saludos genéricos como "Estimado cliente" en lugar de tu nombre real.</p>
+                  </div>
+                </div>
+
+                <div class="señal-item">
+                  <div class="señal-header">
+                    <i class="fas fa-desktop"></i>
+                    <h4>Sitios Web Falsos</h4>
+                  </div>
+                  <p>Si entras a una página, verifica la barra de direcciones del navegador.</p>
+                  <div class="señal-ejemplo">
+                    <div class="ejemplo-malo">
+                      <strong>Ejemplo Sospechoso:</strong>
+                      <p>Un sitio que pide datos sensibles pero:<br>- No tiene el candado de seguridad<br>- La dirección es amaz0n.com en lugar de amazon.com</p>
+                    </div>
+                    <div class="ejemplo-bueno">
+                      <strong>Ejemplo Legítimo:</strong>
+                      <p>- Tiene el candado de seguridad (HTTPS)<br>- La dirección es correcta: www.paypal.com</p>
+                    </div>
+                  </div>
+                  <div class="señal-consejo">
+                    <i class="fas fa-lightbulb"></i>
+                    <p>Nunca ingreses información sensible en sitios sin HTTPS (candado verde).</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="checklist-container">
+            <h3><i class="fas fa-clipboard-check"></i> Checklist Antiphishing</h3>
+            <div class="checklist">
+              <div class="checklist-item">
+                <input type="checkbox" id="check1">
+                <label for="check1">Verifico la dirección completa del remitente</label>
+              </div>
+              <div class="checklist-item">
+                <input type="checkbox" id="check2">
+                <label for="check2">Reviso los enlaces pasando el cursor sobre ellos</label>
+              </div>
+              <div class="checklist-item">
+                <input type="checkbox" id="check3">
+                <label for="check3">Busco errores gramaticales o de ortografía</label>
+              </div>
+              <div class="checklist-item">
+                <input type="checkbox" id="check4">
+                <label for="check4">Verifico que el sitio tenga HTTPS (candado)</label>
+              </div>
+              <div class="checklist-item">
+                <input type="checkbox" id="check5">
+                <label for="check5">Desconfío de mensajes que crean urgencia artificial</label>
+              </div>
+              <div class="checklist-item">
+                <input type="checkbox" id="check6">
+                <label for="check6">Nunca comparto contraseñas por correo o mensaje</label>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article id="autenticacion" class="content-section">
+          <h2><i class="fas fa-lock"></i> Mecanismos de Autenticación Segura</h2>
+          <p>Si, a pesar de las precauciones, caes en un engaño y entregas tu contraseña, estos mecanismos son tu última línea de defensa. Se trata de poner "dos cerraduras" a la puerta.</p>
+          
+          <div class="autenticacion-container">
+            <div class="autenticacion-intro">
+              <div class="intro-card">
+                <h3><i class="fas fa-shield-alt"></i> La Evolución de la Autenticación</h3>
+                <p>Desde las simples contraseñas hasta la biometría, los métodos de autenticación han evolucionado para ofrecer mayor seguridad contra las crecientes amenazas digitales.</p>
+              </div>
+            </div>
+
+            <div class="mecanismos-grid">
+              <div class="mecanismo-card">
+                <div class="mecanismo-header">
+                  <div class="mecanismo-icon">
+                    <i class="fas fa-mobile-alt"></i>
+                  </div>
+                  <h3>Doble Factor de Autenticación (2FA)</h3>
+                </div>
+                <div class="mecanismo-content">
+                  <p>Es una regla de seguridad que exige <strong>dos pruebas diferentes</strong> para confirmar que eres quien dices ser:</p>
+                  <ul>
+                    <li><strong>Algo que sabes:</strong> Tu contraseña</li>
+                    <li><strong>Algo que tienes:</strong> Tu teléfono móvil</li>
+                  </ul>
+                  <div class="mecanismo-funcionamiento">
+                    <h4>¿Cómo funciona?</h4>
+                    <p>Después de introducir tu contraseña, el sistema te pide un código extra que recibes en tu teléfono. Sin ese código, la contraseña no sirve de nada.</p>
+                  </div>
+                  <div class="mecanismo-efectividad">
+                    <span class="efectividad-tag alto">99% efectivo</span>
+                    <span class="uso-tag">Recomendado para todas las cuentas</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="mecanismo-card">
+                <div class="mecanismo-header">
+                  <div class="mecanismo-icon">
+                    <i class="fas fa-key"></i>
+                  </div>
+                  <h3>Tokens de Seguridad</h3>
+                </div>
+                <div class="mecanismo-content">
+                  <p>Son las herramientas que generan los códigos de seguridad para la autenticación de dos factores.</p>
+                  
+                  <div class="token-tipos">
+                    <div class="token-tipo">
+                      <h5><i class="fas fa-mobile"></i> Tokens por App</h5>
+                      <p>Aplicaciones como <strong>Google Authenticator</strong> o <strong>Microsoft Authenticator</strong> que generan códigos temporales que cambian cada 30 segundos.</p>
+                      <div class="token-ventaja">
+                        <i class="fas fa-check-circle"></i>
+                        <span>Más seguros que los códigos por SMS</span>
+                      </div>
+                    </div>
+                    
+                    <div class="token-tipo">
+                      <h5><i class="fas fa-usb"></i> Tokens Físicos</h5>
+                      <p>Pequeños dispositivos (parecidos a una memoria USB) que se conectan al computador para dar acceso.</p>
+                      <div class="token-ventaja">
+                        <i class="fas fa-check-circle"></i>
+                        <span>Máxima seguridad, imposible de interceptar</span>
+                      </div>
+                    </div>
+                  </div>
+                  
+                  <div class="mecanismo-efectividad">
+                    <span class="efectividad-tag critico">99.9% efectivo</span>
+                    <span class="uso-tag">Para cuentas críticas</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="mecanismo-card">
+                <div class="mecanismo-header">
+                  <div class="mecanismo-icon">
+                    <i class="fas fa-fingerprint"></i>
+                  </div>
+                  <h3>Biometría</h3>
+                </div>
+                <div class="mecanismo-content">
+                  <p>Utiliza características físicas únicas e intransferibles para el acceso. <strong>¡Tú eres la llave!</strong></p>
+                  
+                  <div class="biometria-tipos">
+                    <div class="biometria-tipo">
+                      <i class="fas fa-fingerprint"></i>
+                      <div>
+                        <h5>Huella Digital</h5>
+                        <p>Escaneo de las características únicas de tus dedos.</p>
+                      </div>
+                    </div>
+                    
+                    <div class="biometria-tipo">
+                      <i class="fas fa-eye"></i>
+                      <div>
+                        <h5>Reconocimiento Facial</h5>
+                        <p>Análisis de los rasgos faciales (FaceID, Windows Hello).</p>
+                      </div>
+                    </div>
+                    
+                    <div class="biometria-tipo">
+                      <i class="fas fa-eye"></i>
+                      <div>
+                        <h5>Escaneo de Iris</h5>
+                        <p>Análisis del patrón único del iris ocular.</p>
+                      </div>
+                    </div>
+                  </div>
+                  
+                  <div class="biometria-ventaja">
+                    <h4>Ventaja Principal</h4>
+                    <p>Es muy difícil de robar o falsificar en comparación con una contraseña escrita. Tu identidad biológica es única.</p>
+                  </div>
+                  
+                  <div class="mecanismo-efectividad">
+                    <span class="efectividad-tag alto">98% efectivo</span>
+                    <span class="uso-tag">Dispositivos personales</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="configuracion-container">
+              <h3><i class="fas fa-cogs"></i> Configuración Recomendada</h3>
+              <div class="configuracion-pasos">
+                <div class="paso-card">
+                  <div class="paso-numero">1</div>
+                  <div class="paso-content">
+                    <h4>Activa 2FA en tu correo principal</h4>
+                    <p>Tu cuenta de correo es la llave de todas tus demás cuentas. Protégela primero.</p>
+                  </div>
+                </div>
+                
+                <div class="paso-card">
+                  <div class="paso-numero">2</div>
+                  <div class="paso-content">
+                    <h4>Protege tus redes sociales</h4>
+                    <p>Facebook, Instagram, Twitter: activa la autenticación en dos pasos.</p>
+                  </div>
+                </div>
+                
+                <div class="paso-card">
+                  <div class="paso-numero">3</div>
+                  <div class="paso-content">
+                    <h4>Seguridad bancaria y financiera</h4>
+                    <p>Aplica el máximo nivel de seguridad en aplicaciones de banca y pagos.</p>
+                  </div>
+                </div>
+                
+                <div class="paso-card">
+                  <div class="paso-numero">4</div>
+                  <div class="paso-content">
+                    <h4>Cuentas de trabajo</h4>
+                    <p>Protege el acceso a herramientas laborales y almacenamiento en la nube.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article id="video-apoyo" class="content-section">
+          <h2><i class="fas fa-video"></i> Video de Apoyo</h2>
+          <p>Refuerza tu aprendizaje sobre identificación de phishing y mecanismos de autenticación con este video explicativo.</p>
+          
+          <div class="video-container">
+            <div class="video-player">
+              <div class="video-placeholder" id="video-placeholder">
+                <div class="video-thumbnail">
+                  <img src="https://images.pexels.com/photos/7567434/pexels-photo-7567434.jpeg" alt="Video sobre Phishing">
+                  <div class="play-button">
+                    <i class="fas fa-play"></i>
+                  </div>
+                </div>
+                <div class="video-info">
+                  <h4>Identificación de Phishing y Autenticación Segura</h4>
+                  <p>Aprende a detectar intentos de estafa y protege tus cuentas con métodos de autenticación robustos.</p>
+                </div>
+              </div>
+              
+              <div class="video-embed" id="video-embed" style="display: none;">
+                <iframe 
+                  width="100%" 
+                  height="400" 
+                  src="https://www.youtube.com/embed/R12_y2BhKbE" 
+                  title="Video sobre Identificación de Phishing" 
+                  frameborder="0" 
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                  allowfullscreen>
+                </iframe>
+              </div>
+            </div>
+
+            <div class="video-controls">
+              <button id="play-video" class="btn-primary">
+                <i class="fas fa-play"></i> Reproducir Video
+              </button>
+              <button id="pause-video" class="btn-secondary" style="display: none;">
+                <i class="fas fa-pause"></i> Pausar Video
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <article id="evaluacion-modulo" class="content-section">
+          <h2><i class="fas fa-tasks"></i> Evaluación del Módulo</h2>
+          <p>Comprueba tu comprensión sobre identificación de phishing, técnicas de ingeniería social y mecanismos de autenticación segura.</p>
+          
+          <div class="evaluacion-modulo">
+            <div class="quiz-container">
+              <div class="quiz-header">
+                <h3>Cuestionario: Phishing y Engaños Digitales</h3>
+                <div class="quiz-progress">
+                  <span id="current-question">1</span> de <span id="total-questions">5</span>
+                </div>
+              </div>
+
+              <div class="quiz-content">
+                <div class="question active" id="question-1">
+                  <h4>¿Cuál es el objetivo principal de un ataque de phishing?</h4>
+                  <div class="options">
+                    <label class="option">
+                      <input type="radio" name="q1" value="a">
+                      <span>Obtener información confidencial engañando a las personas</span>
+                    </label>
+                    <label class="option">
+                      <input type="radio" name="q1" value="b">
+                      <span>Dañar el hardware del computador</span>
+                    </label>
+                    <label class="option">
+                      <input type="radio" name="q1" value="c">
+                      <span>Mejorar el rendimiento del sistema</span>
+                    </label>
+                  </div>
+                </div>
+
+                <div class="question" id="question-2">
+                  <h4>¿Cuál de estas es una técnica común de ingeniería social?</h4>
+                  <div class="options">
+                    <label class="option">
+                      <input type="radio" name="q2" value="a">
+                      <span>Crear urgencia artificial para que la persona actúe sin pensar</span>
+                    </label>
+                    <label class="option">
+                      <input type="radio" name="q2" value="b">
+                      <span>Actualizar automáticamente el software</span>
+                    </label>
+                    <label class="option">
+                      <input type="radio" name="q2" value="c">
+                      <span>Hacer copias de seguridad de los datos</span>
+                    </label>
+                  </div>
+                </div>
+
+                <div class="question" id="question-3">
+                  <h4>Al recibir un correo sospechoso, ¿qué deberías verificar primero?</h4>
+                  <div class="options">
+                    <label class="option">
+                      <input type="radio" name="q3" value="a">
+                      <span>La dirección completa del remitente</span>
+                    </label>
+                    <label class="option">
+                      <input type="radio" name="q3" value="b">
+                      <span>El diseño y los colores del correo</span>
+                    </label>
+                    <label class="option">
+                      <input type="radio" name="q3" value="c">
+                      <span>La hora en que fue enviado</span>
+                    </label>
+                  </div>
+                </div>
+
+                <div class="question" id="question-4">
+                  <h4>¿Qué representa la autenticación de dos factores (2FA)?</h4>
+                  <div class="options">
+                    <label class="option">
+                      <input type="radio" name="q4" value="a">
+                      <span>Dos pruebas diferentes para verificar la identidad</span>
+                    </label>
+                    <label class="option">
+                      <input type="radio" name="q4" value="b">
+                      <span>Dos contraseñas diferentes para la misma cuenta</span>
+                    </label>
+                    <label class="option">
+                      <input type="radio" name="q4" value="c">
+                      <span>Dos preguntas de seguridad</span>
+                    </label>
+                  </div>
+                </div>
+
+                <div class="question" id="question-5">
+                  <h4>¿Por qué la biometría se considera un método de autenticación seguro?</h4>
+                  <div class="options">
+                    <label class="option">
+                      <input type="radio" name="q5" value="a">
+                      <span>Porque utiliza características físicas únicas y difíciles de falsificar</span>
+                    </label>
+                    <label class="option">
+                      <input type="radio" name="q5" value="b">
+                      <span>Porque es más barata que las contraseñas</span>
+                    </label>
+                    <label class="option">
+                      <input type="radio" name="q5" value="c">
+                      <span>Porque no requiere ningún dispositivo adicional</span>
+                    </label>
+                  </div>
+                </div>
+              </div>
+
+              <div class="quiz-controls">
+                <button id="prev-btn" class="quiz-btn" disabled>
+                  <i class="fas fa-arrow-left"></i> Anterior
+                </button>
+                <button id="next-btn" class="quiz-btn">
+                  Siguiente <i class="fas fa-arrow-right"></i>
+                </button>
+                <button id="submit-btn" class="quiz-btn submit-btn" style="display: none;">
+                  <i class="fas fa-paper-plane"></i> Enviar Respuestas
+                </button>
+              </div>
+            </div>
+
+            <div class="results-container" style="display: none;">
+              <div class="results-card">
+                <div class="results-header">
+                  <i class="fas fa-trophy"></i>
+                  <h3>¡Evaluación Completada!</h3>
+                </div>
+                <div class="results-score">
+                  <span class="score" id="final-score">0</span>
+                  <span class="score-text">de 5 correctas</span>
+                </div>
+                <div class="results-feedback" id="results-feedback">
+                  <!-- Feedback se insertará aquí -->
+                </div>
+                <div class="results-actions">
+                  <button id="retry-btn" class="btn-primary">
+                    <i class="fas fa-redo"></i> Intentar Nuevamente
+                  </button>
+                  <a href="index.html#modulos" class="btn-secondary">
+                    <i class="fas fa-home"></i> Volver a Módulos
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="index.html" class="footer-logo">
+          <i class="fas fa-shield-alt"></i>
+          Ciber<span>Escudo</span>
+        </a>
+        <p>Tu aliado en seguridad digital. Aprende a protegerte en el mundo digital con nuestra web educativa.</p>
+        <div class="social-links">
+          <a href="https://www.instagram.com/juqnseb/"><i class="fab fa-instagram"></i></a>
+        </div>
+      </div>
+
+      <div>
+        <h3>Enlaces Rápidos</h3>
+        <ul class="footer-links">
+          <li><a href="index.html#sobre">Planteamiento</a></li>
+          <li><a href="index.html#modulos">Módulos</a></li>
+          <li><a href="index.html#evaluacion">Evaluación</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; 2025 Ciber‑Escudo Diario — Seguridad Digital. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <script src="modulo4.js"></script>
+</body>
+</html>

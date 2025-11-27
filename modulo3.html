@@ -1,0 +1,638 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vulnerabilidades y Exposiciones | CiberEscudo</title>
+  <link rel="stylesheet" href="modulo3.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Poppins:wght@600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+  <header class="header">
+    <nav class="nav container">
+      <a class="logo" href="index.html">
+        <i class="fas fa-shield-alt"></i>
+        Ciber<span>Escudo</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html#sobre">Planteamiento</a></li>
+        <li><a href="index.html#modulos">Módulos</a></li>
+        <li><a href="index.html#evaluacion">Evaluación</a></li>
+      </ul>
+      <button class="menu-btn">
+        <i class="fas fa-bars"></i>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero-modulo container">
+      <div class="hero-modulo-text">
+        <h1>Vulnerabilidades y Exposiciones</h1>
+        <p>Reconoce los puntos débiles que pueden ser aprovechados por atacantes y aprende cómo reducirlos efectivamente.</p>
+        
+      </div>
+      <div class="hero-modulo-img">
+        <img src="https://images.pexels.com/photos/4709289/pexels-photo-4709289.jpeg" alt="Vulnerabilidades y Exposiciones" />
+      </div>
+    </section>
+
+    <section class="modulo-content container">
+      <div class="content-nav">
+        <h3>Contenido del Módulo</h3>
+        <ul>
+          <li><a href="#conceptos" class="nav-link active">Conceptos Básicos</a></li>
+          <li><a href="#exposiciones" class="nav-link">Exposiciones Comunes</a></li>
+          <li><a href="#ciclo-vulnerabilidad" class="nav-link">Ciclo de Vulnerabilidad</a></li>
+          <li><a href="#buenas-practicas" class="nav-link">Buenas Prácticas</a></li>
+          <li><a href="#video-apoyo" class="nav-link">Video de Apoyo</a></li>
+          <li><a href="#evaluacion-modulo" class="nav-link">Evaluación</a></li>
+        </ul>
+      </div>
+
+      <div class="content-main">
+        <article id="conceptos" class="content-section">
+          <h2><i class="fas fa-shield-virus"></i> Conceptos Básicos</h2>
+          <p>Comprender la diferencia fundamental entre vulnerabilidades y exposiciones es el primer paso para proteger nuestros sistemas.</p>
+          
+          <div class="conceptos-grid">
+            <div class="concepto-card">
+              <div class="concepto-icon vulnerabilidad">
+                <i class="fas fa-bug"></i>
+              </div>
+              <h3>Vulnerabilidad</h3>
+              <p>Un fallo, error o debilidad en un sistema tecnológico. Es como un <strong>agujero en una pared</strong> que compromete la estructura.</p>
+              <ul class="concepto-ejemplos">
+                <li>Error de programación en una aplicación</li>
+                <li>Configuración incorrecta del sistema</li>
+                <li>Falta de validación de entrada de datos</li>
+              </ul>
+            </div>
+
+            <div class="concepto-card">
+              <div class="concepto-icon exposicion">
+                <i class="fas fa-door-open"></i>
+              </div>
+              <h3>Exposición</h3>
+              <p>Cuando una vulnerabilidad está accesible para ser explotada. Es como un <strong>agujero que da a la calle sin rejas</strong>.</p>
+              <ul class="concepto-ejemplos">
+                <li>Puerto de red abierto al público</li>
+                <li>Servicio sin autenticación</li>
+                <li>API expuesta sin protección</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="info-card">
+            <div class="info-icon">
+              <i class="fas fa-lightbulb"></i>
+            </div>
+            <div class="info-content">
+              <h4>Para el Usuario No Técnico</h4>
+              <p>Cualquier dispositivo o programa puede tener "puertas traseras" accidentales que los atacantes buscan constantemente. El objetivo es <strong>cerrar esas puertas antes de que alguien entre</strong>.</p>
+            </div>
+          </div>
+        </article>
+
+        <article id="exposiciones" class="content-section">
+          <h2><i class="fas fa-exclamation-triangle"></i> Exposiciones Comunes en Software y Redes</h2>
+          <p>Estos son los problemas más habituales que ponen en riesgo la seguridad, explicados de forma sencilla para todos los usuarios.</p>
+          
+          <div class="exposiciones-container">
+            <div class="exposicion-categoria">
+              <h3><i class="fas fa-desktop"></i> En Software (Programas y Aplicaciones)</h3>
+              
+              <div class="exposicion-grid">
+                <div class="exposicion-item">
+                  <div class="exposicion-header">
+                    <i class="fas fa-sync-alt"></i>
+                    <h4>Programas Desactualizados</h4>
+                  </div>
+                  <p>Usar versiones viejas de sistemas operativos (como Windows 7) o navegadores. Los fabricantes lanzan actualizaciones para tapar huecos de seguridad; si no actualizas, el hueco sigue abierto.</p>
+                  <div class="exposicion-riesgo">
+                    <span class="riesgo-tag alto">Alto Riesgo</span>
+                    <span class="frecuencia-tag">Muy Común</span>
+                  </div>
+                </div>
+
+                <div class="exposicion-item">
+                  <div class="exposicion-header">
+                    <i class="fas fa-key"></i>
+                    <h4>Contraseñas Débiles o Repetidas</h4>
+                  </div>
+                  <p>Usar la misma clave para todo o claves fáciles de adivinar (como "123456" o el nombre de la empresa). Esta es la exposición más común y explotada.</p>
+                  <div class="exposicion-riesgo">
+                    <span class="riesgo-tag critico">Crítico</span>
+                    <span class="frecuencia-tag">Extremadamente Común</span>
+                  </div>
+                </div>
+
+                <div class="exposicion-item">
+                  <div class="exposicion-header">
+                    <i class="fas fa-user-cog"></i>
+                    <h4>Permisos Excesivos</h4>
+                  </div>
+                  <p>Que un usuario tenga acceso a modificar archivos o carpetas que no necesita para su trabajo diario. Si ese usuario es atacado, el daño será mayor.</p>
+                  <div class="exposicion-riesgo">
+                    <span class="riesgo-tag medio">Medio Riesgo</span>
+                    <span class="frecuencia-tag">Común</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="exposicion-categoria">
+              <h3><i class="fas fa-wifi"></i> En Redes (Conectividad)</h3>
+              
+              <div class="exposicion-grid">
+                <div class="exposicion-item">
+                  <div class="exposicion-header">
+                    <i class="fas fa-network-wired"></i>
+                    <h4>Wi-Fi Inseguro</h4>
+                  </div>
+                  <p>Conectarse a redes de la empresa o personales sin contraseñas robustas, o usar redes públicas (cafeterías/aeropuertos) para enviar información confidencial.</p>
+                  <div class="exposicion-riesgo">
+                    <span class="riesgo-tag alto">Alto Riesgo</span>
+                    <span class="frecuencia-tag">Muy Común</span>
+                  </div>
+                </div>
+
+                <div class="exposicion-item">
+                  <div class="exposicion-header">
+                    <i class="fas fa-cogs"></i>
+                    <h4>Configuraciones de Fábrica</h4>
+                  </div>
+                  <p>Instalar un router o una impresora y dejar la contraseña que viene por defecto (generalmente "admin/admin"). Esta información es pública en internet.</p>
+                  <div class="exposicion-riesgo">
+                    <span class="riesgo-tag critico">Crítico</span>
+                    <span class="frecuencia-tag">Común</span>
+                  </div>
+                </div>
+
+                <div class="exposicion-item">
+                  <div class="exposicion-header">
+                    <i class="fas fa-plug"></i>
+                    <h4>Puertos de Red Abiertos</h4>
+                  </div>
+                  <p>Servicios de red expuestos innecesariamente al internet público, creando puntos de entrada para atacantes.</p>
+                  <div class="exposicion-riesgo">
+                    <span class="riesgo-tag alto">Alto Riesgo</span>
+                    <span class="frecuencia-tag">Moderado</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article id="ciclo-vulnerabilidad" class="content-section">
+          <h2><i class="fas fa-redo-alt"></i> Ciclo de Vulnerabilidad: Detección, Mitigación y Actualización</h2>
+          <p>Este es el proceso paso a paso que debemos seguir cuando existe un riesgo. Es un ciclo continuo de tres etapas que se repite constantemente.</p>
+          
+          <div class="ciclo-container">
+            <div class="ciclo-etapas">
+              <div class="etapa-card">
+                <div class="etapa-header">
+                  <div class="etapa-number">1</div>
+                  <h3>Detección</h3>
+                </div>
+                <div class="etapa-content">
+                  <h4>Encontrar el Problema</h4>
+                  <p>Es la etapa de vigilancia activa. No necesitamos ser hackers para detectar riesgos en nuestros sistemas.</p>
+                  
+                  <div class="etapa-acciones">
+                    <h5>Acciones Recomendadas:</h5>
+                    <ul>
+                      <li>Prestar atención a las alertas del antivirus</li>
+                      <li>Notificar si el computador funciona inusualmente lento</li>
+                      <li>Reportar ventanas emergentes extrañas</li>
+                      <li>Monitorear logs del sistema</li>
+                    </ul>
+                  </div>
+                  
+                  <div class="etapa-herramientas">
+                    <h5>Herramientas Utilizadas:</h5>
+                    <div class="herramientas-tags">
+                      <span class="herramienta-tag">Antivirus</span>
+                      <span class="herramienta-tag">Escáneres Automáticos</span>
+                      <span class="herramienta-tag">Monitoreo de Red</span>
+                      <span class="herramienta-tag">Log Analysis</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="etapa-card">
+                <div class="etapa-header">
+                  <div class="etapa-number">2</div>
+                  <h3>Mitigación</h3>
+                </div>
+                <div class="etapa-content">
+                  <h4>Contención Temporal</h4>
+                  <p>A veces no hay una solución definitiva inmediata, pero debemos reducir el riesgo mientras se encuentra la solución permanente.</p>
+                  
+                  <div class="etapa-acciones">
+                    <h5>Acciones Recomendadas:</h5>
+                    <ul>
+                      <li>Desconectar el equipo de internet temporalmente</li>
+                      <li>Deshabilitar servicios o funciones afectadas</li>
+                      <li>Implementar reglas de firewall temporales</li>
+                      <li>Aislar sistemas comprometidos</li>
+                    </ul>
+                  </div>
+                  
+                  <div class="etapa-ejemplo">
+                    <i class="fas fa-first-aid"></i>
+                    <p><strong>Ejemplo:</strong> Es como poner un vendaje antes de ir al médico - no cura la herida, pero evita que empeore.</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="etapa-card">
+                <div class="etapa-header">
+                  <div class="etapa-number">3</div>
+                  <h3>Actualización</h3>
+                </div>
+                <div class="etapa-content">
+                  <h4>Solución Definitiva</h4>
+                  <p>Es el paso final para cerrar la vulnerabilidad de manera permanente y prevenir futuras explotaciones.</p>
+                  
+                  <div class="etapa-acciones">
+                    <h5>Acciones Recomendadas:</h5>
+                    <ul>
+                      <li>Instalar parches de seguridad oficiales</li>
+                      <li>Actualizar sistemas operativos y aplicaciones</li>
+                      <li>Reconfigurar sistemas de forma segura</li>
+                      <li>Validar que la solución funciona correctamente</li>
+                    </ul>
+                  </div>
+                  
+                  <div class="etapa-nota">
+                    <i class="fas fa-check-circle"></i>
+                    <p><strong>Resultado:</strong> Una vez actualizado el sistema, el fallo desaparece y el ciclo termina para ese problema específico.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="ciclo-infografia">
+              <div class="infografia-card">
+                <h4><i class="fas fa-infinity"></i> Ciclo Continuo</h4>
+                <p>La seguridad no es un evento único, sino un proceso constante. Cada vez que se cierra una vulnerabilidad, comienza la búsqueda de la siguiente.</p>
+                <div class="infografia-stats">
+                  <div class="stat-item">
+                    <span class="stat-number">0</span>
+                    <span class="stat-label">Días sin vulnerabilidades</span>
+                  </div>
+                  <div class="stat-item">
+                    <span class="stat-number">+100</span>
+                    <span class="stat-label">Nuevas vulnerabilidades mensuales</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article id="buenas-practicas" class="content-section">
+          <h2><i class="fas fa-check-double"></i> Buenas Prácticas de Seguridad Técnica</h2>
+          <p>Son los hábitos diarios que evitan que las vulnerabilidades se conviertan en un problema real. Implementar estas prácticas reduce significativamente el riesgo.</p>
+          
+          <div class="practicas-grid">
+            <div class="practica-card">
+              <div class="practica-icon">
+                <i class="fas fa-key"></i>
+              </div>
+              <h3>Higiene de Contraseñas</h3>
+              <p>Gestión adecuada de credenciales de acceso para prevenir accesos no autorizados.</p>
+              <ul class="practica-detalles">
+                <li>Cambiar las claves periódicamente (cada 90 días)</li>
+                <li>Utilizar frases largas en lugar de palabras cortas</li>
+                <li>Activar siempre la "verificación en dos pasos"</li>
+                <li>Usar un gestor de contraseñas confiable</li>
+                <li>Nunca reutilizar contraseñas entre servicios</li>
+              </ul>
+              <div class="practica-impacto">
+                <span class="impacto-tag alto">Alto Impacto</span>
+                <span class="dificultad-tag facil">Fácil Implementación</span>
+              </div>
+            </div>
+
+            <div class="practica-card">
+              <div class="practica-icon">
+                <i class="fas fa-ban"></i>
+              </div>
+              <h3>Política de "Solo lo Necesario"</h3>
+              <p>Minimizar la superficie de ataque instalando solo lo estrictamente necesario.</p>
+              <ul class="practica-detalles">
+                <li>Instalar únicamente aplicaciones autorizadas</li>
+                <li>Deshabilitar servicios y puertos innecesarios</li>
+                <li>Eliminar software obsoleto o no utilizado</li>
+                <li>Revisar permisos de aplicaciones regularmente</li>
+                <li>Implementar listas blancas de aplicaciones</li>
+              </ul>
+              <div class="practica-impacto">
+                <span class="impacto-tag medio">Medio Impacto</span>
+                <span class="dificultad-tag moderado">Moderada Implementación</span>
+              </div>
+            </div>
+
+            <div class="practica-card">
+              <div class="practica-icon">
+                <i class="fas fa-cloud-download-alt"></i>
+              </div>
+              <h3>Copias de Seguridad (Backups)</h3>
+              <p>Protección de datos críticos mediante respaldos regulares y seguros.</p>
+              <ul class="practica-detalles">
+                <li>Guardar información en la nube o servidores seguros</li>
+                <li>Realizar backups automáticos diarios/semanales</li>
+                <li>Verificar regularmente la integridad de los backups</li>
+                <li>Mantener copias fuera del sitio principal (off-site)</li>
+                <li>Probar regularmente el proceso de restauración</li>
+              </ul>
+              <div class="practica-impacto">
+                <span class="impacto-tag critico">Crítico Impacto</span>
+                <span class="dificultad-tag moderado">Moderada Implementación</span>
+              </div>
+            </div>
+
+            <div class="practica-card">
+              <div class="practica-icon">
+                <i class="fas fa-lock"></i>
+              </div>
+              <h3>Cierre de Sesión y Bloqueo</h3>
+              <p>Protección física y lógica de estaciones de trabajo y dispositivos.</p>
+              <ul class="practica-detalles">
+                <li>Bloquear la pantalla (Windows + L) al levantarse</li>
+                <li>Configurar bloqueo automático después de 5 minutos</li>
+                <li>Cerrar sesión completamente al finalizar la jornada</li>
+                <li>No dejar dispositivos desatendidos en áreas públicas</li>
+                <li>Usar protectores de pantalla con contraseña</li>
+              </ul>
+              <div class="practica-impacto">
+                <span class="impacto-tag medio">Medio Impacto</span>
+                <span class="dificultad-tag facil">Fácil Implementación</span>
+              </div>
+            </div>
+
+            <div class="practica-card">
+              <div class="practica-icon">
+                <i class="fas fa-sync-alt"></i>
+              </div>
+              <h3>Actualizaciones Regulares</h3>
+              <p>Mantenimiento proactivo de sistemas y aplicaciones.</p>
+              <ul class="practica-detalles">
+                <li>Habilitar actualizaciones automáticas cuando sea posible</li>
+                <li>Establecer ventanas de mantenimiento regulares</li>
+                <li>Probar actualizaciones en entorno controlado primero</li>
+                <li>Mantener inventario de software y versiones</li>
+                <li>Suscribirse a alertas de seguridad de fabricantes</li>
+              </ul>
+              <div class="practica-impacto">
+                <span class="impacto-tag alto">Alto Impacto</span>
+                <span class="dificultad-tag moderado">Moderada Implementación</span>
+              </div>
+            </div>
+
+            <div class="practica-card">
+              <div class="practica-icon">
+                <i class="fas fa-user-shield"></i>
+              </div>
+              <h3>Concienciación del Usuario</h3>
+              <p>Capacitación continua en seguridad para todos los colaboradores.</p>
+              <ul class="practica-detalles">
+                <li>Realizar entrenamientos regulares de seguridad</li>
+                <li>Simular ataques de phishing controlados</li>
+                <li>Establecer canales claros para reportar incidentes</li>
+                <li>Promover cultura de seguridad organizacional</li>
+                <li>Reconocer y premiar buenas prácticas</li>
+              </ul>
+              <div class="practica-impacto">
+                <span class="impacto-tag alto">Alto Impacto</span>
+                <span class="dificultad-tag moderado">Moderada Implementación</span>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article id="video-apoyo" class="content-section">
+          <h2><i class="fas fa-video"></i> Video de Apoyo</h2>
+          <p>Refuerza tu aprendizaje sobre vulnerabilidades y exposiciones con este video explicativo.</p>
+          
+          <div class="video-container">
+            <div class="video-player">
+              <div class="video-placeholder" id="video-placeholder">
+                <div class="video-thumbnail">
+                  <img src="https://images.pexels.com/photos/7567434/pexels-photo-7567434.jpeg" alt="Video sobre Vulnerabilidades">
+                  <div class="play-button">
+                    <i class="fas fa-play"></i>
+                  </div>
+                </div>
+
+              </div>
+              
+              <div class="video-embed" id="video-embed" style="display: none;">
+                <iframe 
+                  width="100%" 
+                  height="400" 
+                  <iframe width="560" height="315" src="https://www.youtube.com/embed/5OLeuzwEeng?si=oxaMPARUBQJC4EjD" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe> 
+                  title="Video sobre Gestión de Vulnerabilidades" 
+                  frameborder="0" 
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                  allowfullscreen>
+                </iframe>
+              </div>
+            </div>
+
+            <div class="video-controls">
+              <button id="play-video" class="btn-primary">
+                <i class="fas fa-play"></i> Reproducir Video
+              </button>
+              <button id="pause-video" class="btn-secondary" style="display: none;">
+                <i class="fas fa-pause"></i> Pausar Video
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <article id="evaluacion-modulo" class="content-section">
+          <h2><i class="fas fa-tasks"></i> Evaluación del Módulo</h2>
+          <p>Comprueba tu comprensión sobre vulnerabilidades, exposiciones y mejores prácticas de seguridad.</p>
+          
+          <div class="evaluacion-modulo">
+            <div class="quiz-container">
+              <div class="quiz-header">
+                <h3>Cuestionario: Vulnerabilidades y Exposiciones</h3>
+                <div class="quiz-progress">
+                  <span id="current-question">1</span> de <span id="total-questions">5</span>
+                </div>
+              </div>
+
+              <div class="quiz-content">
+                <div class="question active" id="question-1">
+                  <h4>¿Cuál es la diferencia principal entre vulnerabilidad y exposición?</h4>
+                  <div class="options">
+                    <label class="option">
+                      <input type="radio" name="q1" value="a">
+                      <span>Una vulnerabilidad es un error, una exposición es cuando ese error es accesible</span>
+                    </label>
+                    <label class="option">
+                      <input type="radio" name="q1" value="b">
+                      <span>Son términos sinónimos en ciberseguridad</span>
+                    </label>
+                    <label class="option">
+                      <input type="radio" name="q1" value="c">
+                      <span>La vulnerabilidad afecta software, la exposición afecta hardware</span>
+                    </label>
+                  </div>
+                </div>
+
+                <div class="question" id="question-2">
+                  <h4>¿Cuál de estas es una exposición común en redes?</h4>
+                  <div class="options">
+                    <label class="option">
+                      <input type="radio" name="q2" value="a">
+                      <span>Contraseñas de fábrica en routers</span>
+                    </label>
+                    <label class="option">
+                      <input type="radio" name="q2" value="b">
+                      <span>Usar un navegador actualizado</span>
+                    </label>
+                    <label class="option">
+                      <input type="radio" name="q2" value="c">
+                      <span>Tener un antivirus instalado</span>
+                    </label>
+                  </div>
+                </div>
+
+                <div class="question" id="question-3">
+                  <h4>En el ciclo de vulnerabilidad, ¿qué representa la etapa de mitigación?</h4>
+                  <div class="options">
+                    <label class="option">
+                      <input type="radio" name="q3" value="a">
+                      <span>Una solución temporal mientras se encuentra la definitiva</span>
+                    </label>
+                    <label class="option">
+                      <input type="radio" name="q3" value="b">
+                      <span>La instalación de parches de seguridad</span>
+                    </label>
+                    <label class="option">
+                      <input type="radio" name="q3" value="c">
+                      <span>La identificación inicial del problema</span>
+                    </label>
+                  </div>
+                </div>
+
+                <div class="question" id="question-4">
+                  <h4>¿Cuál de estas buenas prácticas tiene el mayor impacto en seguridad?</h4>
+                  <div class="options">
+                    <label class="option">
+                      <input type="radio" name="q4" value="a">
+                      <span>Realizar copias de seguridad regulares</span>
+                    </label>
+                    <label class="option">
+                      <input type="radio" name="q4" value="b">
+                      <span>Usar protector de pantalla con logo de la empresa</span>
+                    </label>
+                    <label class="option">
+                      <input type="radio" name="q4" value="c">
+                      <span>Cambiar el fondo de pantalla mensualmente</span>
+                    </label>
+                  </div>
+                </div>
+
+                <div class="question" id="question-5">
+                  <h4>¿Por qué es importante el ciclo continuo de gestión de vulnerabilidades?</h4>
+                  <div class="options">
+                    <label class="option">
+                      <input type="radio" name="q5" value="a">
+                      <span>Porque nuevas vulnerabilidades aparecen constantemente</span>
+                    </label>
+                    <label class="option">
+                      <input type="radio" name="q5" value="b">
+                      <span>Porque es un requisito legal una vez al año</span>
+                    </label>
+                    <label class="option">
+                      <input type="radio" name="q5" value="c">
+                      <span>Porque los hackers solo atacan los viernes</span>
+                    </label>
+                  </div>
+                </div>
+              </div>
+
+              <div class="quiz-controls">
+                <button id="prev-btn" class="quiz-btn" disabled>
+                  <i class="fas fa-arrow-left"></i> Anterior
+                </button>
+                <button id="next-btn" class="quiz-btn">
+                  Siguiente <i class="fas fa-arrow-right"></i>
+                </button>
+                <button id="submit-btn" class="quiz-btn submit-btn" style="display: none;">
+                  <i class="fas fa-paper-plane"></i> Enviar Respuestas
+                </button>
+              </div>
+            </div>
+
+            <div class="results-container" style="display: none;">
+              <div class="results-card">
+                <div class="results-header">
+                  <i class="fas fa-trophy"></i>
+                  <h3>¡Evaluación Completada!</h3>
+                </div>
+                <div class="results-score">
+                  <span class="score" id="final-score">0</span>
+                  <span class="score-text">de 5 correctas</span>
+                </div>
+                <div class="results-feedback" id="results-feedback">
+                  <!-- Feedback se insertará aquí -->
+                </div>
+                <div class="results-actions">
+                  <button id="retry-btn" class="btn-primary">
+                    <i class="fas fa-redo"></i> Intentar Nuevamente
+                  </button>
+                  <a href="index.html#modulos" class="btn-secondary">
+                    <i class="fas fa-home"></i> Volver a Módulos
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="index.html" class="footer-logo">
+          <i class="fas fa-shield-alt"></i>
+          Ciber<span>Escudo</span>
+        </a>
+        <p>Tu aliado en seguridad digital. Aprende a protegerte en el mundo digital con nuestra web educativa.</p>
+        <div class="social-links">
+          <a href="https://www.instagram.com/juqnseb/"><i class="fab fa-instagram"></i></a>
+        </div>
+      </div>
+
+      <div>
+        <h3>Enlaces Rápidos</h3>
+        <ul class="footer-links">
+          <li><a href="index.html#sobre">Planteamiento</a></li>
+          <li><a href="index.html#modulos">Módulos</a></li>
+          <li><a href="index.html#evaluacion">Evaluación</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; 2025 Ciber‑Escudo Diario — Seguridad Digital. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <script src="modulo3.js"></script>
+</body>
+</html>

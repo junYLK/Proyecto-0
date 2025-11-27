@@ -1,0 +1,580 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Malware y Amenazas Persistentes Avanzadas | CiberEscudo</title>
+  <link rel="stylesheet" href="modulo2.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Poppins:wght@600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+  <header class="header">
+    <nav class="nav container">
+      <a class="logo" href="index.html">
+        <i class="fas fa-shield-alt"></i>
+        Ciber<span>Escudo</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html#sobre">Planteamiento</a></li>
+        <li><a href="index.html#modulos">Módulos</a></li>
+        <li><a href="index.html#evaluacion">Evaluación</a></li>
+      </ul>
+      <button class="menu-btn">
+        <i class="fas fa-bars"></i>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero-modulo container">
+      <div class="hero-modulo-text">
+        <h1>Malware y Amenazas Persistentes Avanzadas</h1>
+        <p>Profundiza en los tipos de ataques más comunes y complejos que enfrentan los sistemas modernos.</p>
+        <div class="modulo-meta">
+          <div class="meta-item">
+            <i class="fas fa-clock"></i>
+            <span>Duración: 45 min</span>
+          </div>
+          <div class="meta-item">
+            <i class="fas fa-layer-group"></i>
+            <span>Nivel: Intermedio</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero-modulo-img">
+        <img src="https://images.pexels.com/photos/60504/security-protection-anti-virus-software-60504.jpeg" alt="Malware y Amenazas" />
+      </div>
+    </section>
+
+    <section class="modulo-content container">
+      <div class="content-nav">
+        <h3>Contenido del Módulo</h3>
+        <ul>
+          <li><a href="#malware" class="nav-link active">Definición de Malware</a></li>
+          <li><a href="#tipos-malware" class="nav-link">Tipos de Malware</a></li>
+          <li><a href="#apt" class="nav-link">Amenazas APT</a></li>
+          <li><a href="#fases-apt" class="nav-link">Fases de Ataque APT</a></li>
+          <li><a href="#video-apoyo" class="nav-link">Video de Apoyo</a></li>
+          <li><a href="#importancia" class="nav-link">Importancia</a></li>
+          <li><a href="#evaluacion-modulo" class="nav-link">Evaluación</a></li>
+        </ul>
+      </div>
+
+      <div class="content-main">
+        <article id="malware" class="content-section">
+          <h2><i class="fas fa-bug"></i> Definición de Malware</h2>
+          <p>El <strong>malware</strong> (software malicioso) es cualquier programa o código creado con la intención de dañar sistemas, robar información, interrumpir operaciones o tomar control no autorizado de dispositivos.</p>
+          
+          <div class="info-card">
+            <div class="info-icon">
+              <i class="fas fa-exclamation-triangle"></i>
+            </div>
+            <div class="info-content">
+              <h4>Objetivos del Malware</h4>
+              <p>Puede variar desde generar molestias hasta comprometer infraestructuras críticas, con fines económicos, políticos o de sabotaje.</p>
+            </div>
+          </div>
+        </article>
+
+        <article id="tipos-malware" class="content-section">
+          <h2><i class="fas fa-shield-virus"></i> Tipos de Malware</h2>
+          <p>Conoce los principales tipos de software malicioso y sus características distintivas.</p>
+          
+          <div class="malware-grid">
+            <div class="malware-card">
+              <div class="malware-icon virus">
+                <i class="fas fa-virus"></i>
+              </div>
+              <h3>Virus</h3>
+              <p>Programas que se adhieren a archivos legítimos y se replican cuando estos se ejecutan.</p>
+              <ul class="malware-features">
+                <li>Corrompe datos y daña sistemas</li>
+                <li>Se propaga por dispositivos extraíbles</li>
+                <li>Se activa con la ejecución del archivo</li>
+              </ul>
+            </div>
+
+            <div class="malware-card">
+              <div class="malware-icon trojan">
+                <i class="fas fa-horse-head"></i>
+              </div>
+              <h3>Troyanos</h3>
+              <p>Se disfrazan de software legítimo para engañar al usuario y permitir acceso no autorizado.</p>
+              <ul class="malware-features">
+                <li>Instalan puertas traseras (backdoors)</li>
+                <li>Control remoto del equipo</li>
+                <li>No se replican automáticamente</li>
+              </ul>
+            </div>
+
+            <div class="malware-card">
+              <div class="malware-icon ransomware">
+                <i class="fas fa-lock"></i>
+              </div>
+              <h3>Ransomware</h3>
+              <p>Bloquea o cifra archivos del sistema y exige un rescate económico para devolver el acceso.</p>
+              <ul class="malware-features">
+                <li>Propagación por phishing</li>
+                <li>Explotación de vulnerabilidades</li>
+                <li>Impacto económico directo</li>
+              </ul>
+            </div>
+
+            <div class="malware-card">
+              <div class="malware-icon worm">
+                <i class="fas fa-worm"></i>
+              </div>
+              <h3>Gusanos (Worms)</h3>
+              <p>Se replican automáticamente sin necesidad de intervención del usuario.</p>
+              <ul class="malware-features">
+                <li>Expansión rápida en redes</li>
+                <li>Explota vulnerabilidades</li>
+                <li>Consumo de recursos</li>
+              </ul>
+            </div>
+
+            <div class="malware-card">
+              <div class="malware-icon spyware">
+                <i class="fas fa-eye"></i>
+              </div>
+              <h3>Spyware</h3>
+              <p>Diseñado para espiar la actividad del usuario y recopilar información sensible.</p>
+              <ul class="malware-features">
+                <li>Registra teclas (keyloggers)</li>
+                <li>Captura contraseñas</li>
+                <li>Monitorea navegación</li>
+              </ul>
+            </div>
+
+            <div class="malware-card">
+              <div class="malware-icon adware">
+                <i class="fas fa-ad"></i>
+              </div>
+              <h3>Adware</h3>
+              <p>Muestra publicidad invasiva y no solicitada, recopilando información del usuario.</p>
+              <ul class="malware-features">
+                <li>Publicidad intrusiva</li>
+                <li>Recolección de datos</li>
+                <li>Ralentización del sistema</li>
+              </ul>
+            </div>
+
+            <div class="malware-card">
+              <div class="malware-icon rootkit">
+                <i class="fas fa-ghost"></i>
+              </div>
+              <h3>Rootkits</h3>
+              <p>Ocultan procesos o archivos maliciosos dentro del sistema para evadir detección.</p>
+              <ul class="malware-features">
+                <li>Ocultamiento avanzado</li>
+                <li>Acceso persistente</li>
+                <li>Detección difícil</li>
+              </ul>
+            </div>
+
+            <div class="malware-card">
+              <div class="malware-icon botnet">
+                <i class="fas fa-robot"></i>
+              </div>
+              <h3>Botnets</h3>
+              <p>Redes de dispositivos infectados controlados de forma centralizada para ataques masivos.</p>
+              <ul class="malware-features">
+                <li>Ataques DDoS</li>
+                <li>Envío de spam</li>
+                <li>Minería ilegal</li>
+              </ul>
+            </div>
+          </div>
+        </article>
+
+        <article id="apt" class="content-section">
+          <h2><i class="fas fa-user-secret"></i> Amenazas Persistentes Avanzadas (APT)</h2>
+          <p>Las <strong>APT (Advanced Persistent Threats)</strong> son uno de los tipos de ataques más sofisticados y peligrosos, realizados por grupos organizados con motivaciones económicas, políticas o militares.</p>
+          
+          <div class="apt-characteristics">
+            <h3><i class="fas fa-list-alt"></i> Características Principales</h3>
+            <div class="characteristics-grid">
+              <div class="characteristic-card">
+                <div class="char-icon">
+                  <i class="fas fa-history"></i>
+                </div>
+                <h4>Persistencia</h4>
+                <p>Permanecen dentro del sistema durante largos períodos sin ser detectados</p>
+              </div>
+
+              <div class="characteristic-card">
+                <div class="char-icon">
+                  <i class="fas fa-mask"></i>
+                </div>
+                <h4>Sigilo</h4>
+                <p>Utilizan técnicas avanzadas de ocultamiento para evadir antivirus y monitoreo</p>
+              </div>
+
+              <div class="characteristic-card">
+                <div class="char-icon">
+                  <i class="fas fa-cogs"></i>
+                </div>
+                <h4>Alta Sofisticación</h4>
+                <p>Emplean exploits desconocidos (zero-days) y malware personalizado</p>
+              </div>
+
+              <div class="characteristic-card">
+                <div class="char-icon">
+                  <i class="fas fa-bullseye"></i>
+                </div>
+                <h4>Objetivo Específico</h4>
+                <p>Buscan información valiosa, espionaje industrial o acceso a sistemas críticos</p>
+              </div>
+
+              <div class="characteristic-card">
+                <div class="char-icon">
+                  <i class="fas fa-users"></i>
+                </div>
+                <h4>Equipo Organizado</h4>
+                <p>Usualmente financiado por estados o grandes organizaciones criminales</p>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article id="fases-apt" class="content-section">
+          <h2><i class="fas fa-project-diagram"></i> Fases de un Ataque APT</h2>
+          <p>Los ataques APT siguen una metodología estructurada en varias fases para garantizar su éxito y persistencia.</p>
+          
+          <div class="fases-timeline">
+            <div class="fase-card">
+              <div class="fase-number">1</div>
+              <div class="fase-content">
+                <h3>Reconocimiento</h3>
+                <p>Investigación previa para identificar vulnerabilidades, empleados, tecnologías y puntos débiles.</p>
+                <div class="fase-techniques">
+                  <span class="tech-tag">Ingeniería social</span>
+                  <span class="tech-tag">Escaneo de redes</span>
+                  <span class="tech-tag">Análisis de metadatos</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="fase-card">
+              <div class="fase-number">2</div>
+              <div class="fase-content">
+                <h3>Intrusión Inicial</h3>
+                <p>El atacante ingresa al sistema mediante diversos vectores de ataque.</p>
+                <div class="fase-techniques">
+                  <span class="tech-tag">Phishing avanzado</span>
+                  <span class="tech-tag">Explotación de vulnerabilidades</span>
+                  <span class="tech-tag">Credenciales filtradas</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="fase-card">
+              <div class="fase-number">3</div>
+              <div class="fase-content">
+                <h3>Expansión Lateral</h3>
+                <p>Una vez dentro, se desplaza entre equipos buscando privilegios más altos.</p>
+                <div class="fase-techniques">
+                  <span class="tech-tag">Mimikatz</span>
+                  <span class="tech-tag">PowerShell</span>
+                  <span class="tech-tag">Pass the Hash</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="fase-card">
+              <div class="fase-number">4</div>
+              <div class="fase-content">
+                <h3>Establecimiento de Persistencia</h3>
+                <p>Instala mecanismos para mantener acceso incluso después de contramedidas.</p>
+                <div class="fase-techniques">
+                  <span class="tech-tag">Backdoors</span>
+                  <span class="tech-tag">Rootkits</span>
+                  <span class="tech-tag">Servicios ocultos</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="fase-card">
+              <div class="fase-number">5</div>
+              <div class="fase-content">
+                <h3>Exfiltración de Datos</h3>
+                <p>Roba información crítica o manipula sistemas de forma sigilosa.</p>
+                <div class="fase-techniques">
+                  <span class="tech-tag">Transferencia lenta</span>
+                  <span class="tech-tag">Cifrado de datos</span>
+                  <span class="tech-tag">Canales encubiertos</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="fase-card">
+              <div class="fase-number">6</div>
+              <div class="fase-content">
+                <h3>Limpieza y Mantenimiento</h3>
+                <p>Elimina rastros de actividad maliciosa y asegura su permanencia continua.</p>
+                <div class="fase-techniques">
+                  <span class="tech-tag">Borrado de logs</span>
+                  <span class="tech-tag">Reemplazo de herramientas</span>
+                  <span class="tech-tag">Actualización de malware</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article id="video-apoyo" class="content-section">
+          <h2><i class="fas fa-video"></i> Video de Apoyo</h2>
+          <p>Refuerza tu aprendizaje con este video explicativo sobre malware y amenazas persistentes avanzadas.</p>
+          
+          <div class="video-container">
+            <div class="video-player">
+              <div class="video-placeholder" id="video-placeholder">
+                <div class="video-thumbnail">
+                  <img src="https://images.pexels.com/photos/577585/pexels-photo-577585.jpeg" alt="Video sobre Malware y APT">
+                  <div class="play-button">
+                    <i class="fas fa-play"></i>
+                  </div>
+                </div>
+                <div class="video-info">
+                  <h4>Malware y Amenazas Persistentes Avanzadas - Explicación Completa</h4>
+                  <p>Duración: 15 min | Nivel: Intermedio</p>
+                </div>
+              </div>
+              
+              <div class="video-embed" id="video-embed" style="display: none;">
+                <iframe 
+                  width="100%" 
+                  height="400" 
+                  <iframe width="560" height="315" src="https://www.youtube.com/embed/vD102jlSkNA?si=ZzCuej6r5DW4LskP" title="" frameborder="0" allow="" referrerpolicy="" allowfullscreen></iframe>
+                  title="Video sobre Malware y APT" 
+                  frameborder="0" 
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                  allowfullscreen>
+                </iframe>
+              </div>
+            </div>
+
+            <div class="video-controls">
+              <button id="play-video" class="btn-primary">
+                <i class="fas fa-play"></i> Reproducir Video
+              </button>
+              <button id="pause-video" class="btn-secondary" style="display: none;">
+                <i class="fas fa-pause"></i> Pausar Video
+              </button>
+            </div>
+
+          </div>
+        </article>
+
+        <article id="importancia" class="content-section">
+          <h2><i class="fas fa-lightbulb"></i> Importancia de Comprender Malware y APT</h2>
+          <p>Los ataques modernos combinan distintos tipos de malware con técnicas avanzadas propias de las APT.</p>
+          
+          <div class="benefits-grid">
+            <div class="benefit-card">
+              <i class="fas fa-shield-alt"></i>
+              <h4>Diseño de Defensas Efectivas</h4>
+              <p>Permite implementar medidas de seguridad apropiadas para cada tipo de amenaza</p>
+            </div>
+
+            <div class="benefit-card">
+              <i class="fas fa-search"></i>
+              <h4>Detección de Comportamientos Anómalos</h4>
+              <p>Facilita la identificación temprana de actividades sospechosas en los sistemas</p>
+            </div>
+
+            <div class="benefit-card">
+              <i class="fas fa-chess-knight"></i>
+              <h4>Preparación frente a Amenazas Persistentes</h4>
+              <p>Ayuda a desarrollar estrategias proactivas contra ataques de larga duración</p>
+            </div>
+
+            <div class="benefit-card">
+              <i class="fas fa-first-aid"></i>
+              <h4>Respuesta a Incidentes Robusta</h4>
+              <p>Permite crear protocolos efectivos para contener y erradicar infecciones</p>
+            </div>
+          </div>
+        </article>
+
+        <article id="evaluacion-modulo" class="content-section">
+          <h2><i class="fas fa-tasks"></i> Evaluación del Módulo</h2>
+          <p>Comprueba tu comprensión sobre malware y amenazas persistentes avanzadas.</p>
+          
+          <div class="evaluacion-modulo">
+            <div class="quiz-container">
+              <div class="quiz-header">
+                <h3>Cuestionario: Malware y APT</h3>
+                <div class="quiz-progress">
+                  <span id="current-question">1</span> de <span id="total-questions">5</span>
+                </div>
+              </div>
+
+              <div class="quiz-content">
+                <div class="question active" id="question-1">
+                  <h4>¿Cuál de estos tipos de malware se disfraza de software legítimo?</h4>
+                  <div class="options">
+                    <label class="option">
+                      <input type="radio" name="q1" value="a">
+                      <span>Virus</span>
+                    </label>
+                    <label class="option">
+                      <input type="radio" name="q1" value="b">
+                      <span>Troyano</span>
+                    </label>
+                    <label class="option">
+                      <input type="radio" name="q1" value="c">
+                      <span>Gusano</span>
+                    </label>
+                  </div>
+                </div>
+
+                <div class="question" id="question-2">
+                  <h4>¿Qué característica define principalmente a las APT?</h4>
+                  <div class="options">
+                    <label class="option">
+                      <input type="radio" name="q2" value="a">
+                      <span>Velocidad de propagación</span>
+                    </label>
+                    <label class="option">
+                      <input type="radio" name="q2" value="b">
+                      <span>Persistencia y sigilo</span>
+                    </label>
+                    <label class="option">
+                      <input type="radio" name="q2" value="c">
+                      <span>Mostrar publicidad</span>
+                    </label>
+                  </div>
+                </div>
+
+                <div class="question" id="question-3">
+                  <h4>¿En qué fase del ataque APT se instalan backdoors?</h4>
+                  <div class="options">
+                    <label class="option">
+                      <input type="radio" name="q3" value="a">
+                      <span>Reconocimiento</span>
+                    </label>
+                    <label class="option">
+                      <input type="radio" name="q3" value="b">
+                      <span>Establecimiento de persistencia</span>
+                    </label>
+                    <label class="option">
+                      <input type="radio" name="q3" value="c">
+                      <span>Exfiltración</span>
+                    </label>
+                  </div>
+                </div>
+
+                <div class="question" id="question-4">
+                  <h4>¿Qué tipo de malware exige un rescate económico?</h4>
+                  <div class="options">
+                    <label class="option">
+                      <input type="radio" name="q4" value="a">
+                      <span>Ransomware</span>
+                    </label>
+                    <label class="option">
+                      <input type="radio" name="q4" value="b">
+                      <span>Spyware</span>
+                    </label>
+                    <label class="option">
+                      <input type="radio" name="q4" value="c">
+                      <span>Adware</span>
+                    </label>
+                  </div>
+                </div>
+
+                <div class="question" id="question-5">
+                  <h4>¿Qué técnica usan las APT para mantenerse ocultas?</h4>
+                  <div class="options">
+                    <label class="option">
+                      <input type="radio" name="q5" value="a">
+                      <span>Rootkits</span>
+                    </label>
+                    <label class="option">
+                      <input type="radio" name="q5" value="b">
+                      <span>Keyloggers</span>
+                    </label>
+                    <label class="option">
+                      <input type="radio" name="q5" value="c">
+                      <span>Adware</span>
+                    </label>
+                  </div>
+                </div>
+              </div>
+
+              <div class="quiz-controls">
+                <button id="prev-btn" class="quiz-btn" disabled>
+                  <i class="fas fa-arrow-left"></i> Anterior
+                </button>
+                <button id="next-btn" class="quiz-btn">
+                  Siguiente <i class="fas fa-arrow-right"></i>
+                </button>
+                <button id="submit-btn" class="quiz-btn submit-btn" style="display: none;">
+                  <i class="fas fa-paper-plane"></i> Enviar Respuestas
+                </button>
+              </div>
+            </div>
+
+            <div class="results-container" style="display: none;">
+              <div class="results-card">
+                <div class="results-header">
+                  <i class="fas fa-trophy"></i>
+                  <h3>¡Evaluación Completada!</h3>
+                </div>
+                <div class="results-score">
+                  <span class="score" id="final-score">0</span>
+                  <span class="score-text">de 5 correctas</span>
+                </div>
+                <div class="results-feedback" id="results-feedback">
+                  <!-- Feedback se insertará aquí -->
+                </div>
+                <div class="results-actions">
+                  <button id="retry-btn" class="btn-primary">
+                    <i class="fas fa-redo"></i> Intentar Nuevamente
+                  </button>
+                  <a href="index.html#modulos" class="btn-secondary">
+                    <i class="fas fa-home"></i> Volver a Módulos
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="index.html" class="footer-logo">
+          <i class="fas fa-shield-alt"></i>
+          Ciber<span>Escudo</span>
+        </a>
+        <p>Tu aliado en seguridad digital. Aprende a protegerte en el mundo digital con nuestra web educativa.</p>
+        <div class="social-links">
+          <a href="https://www.instagram.com/juqnseb/"><i class="fab fa-instagram"></i></a>
+        </div>
+      </div>
+
+      <div>
+        <h3>Enlaces Rápidos</h3>
+        <ul class="footer-links">
+          <li><a href="index.html#sobre">Planteamiento</a></li>
+          <li><a href="index.html#modulos">Módulos</a></li>
+          <li><a href="index.html#evaluacion">Evaluación</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; 2025 Ciber‑Escudo Diario — Seguridad Digital. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <script src="modulo2.js"></script>
+</body>
+</html>

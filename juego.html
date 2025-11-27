@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Juegos Interactivos | CiberEscudo</title>
+  <link rel="stylesheet" href="juego.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Poppins:wght@600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+  <header class="header">
+    <nav class="nav container">
+      <a class="logo" href="index.html">
+        <i class="fas fa-shield-alt"></i>
+        Ciber<span>Escudo</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html#sobre">Planteamiento</a></li>
+        <li><a href="index.html#modulos">Módulos</a></li>
+        <li><a href="index.html#evaluacion">Evaluación</a></li>
+      </ul>
+      <button class="menu-btn">
+        <i class="fas fa-bars"></i>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero-modulo container">
+      <div class="hero-modulo-text">
+        <h1>Juegos Interactivos de Ciberseguridad</h1>
+        <p>Pon a prueba tus conocimientos de forma divertida con estos juegos educativos sobre seguridad digital.</p>
+        <div class="modulo-meta">
+          <div class="meta-item">
+            <i class="fas fa-brain"></i>
+            <span>Aprendizaje Interactivo</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero-modulo-img">
+        <img src="https://images.pexels.com/photos/5474296/pexels-photo-5474296.jpeg" alt="Juegos Interactivos" />
+      </div>
+    </section>
+
+    <section class="modulo-content container">
+      <div class="content-nav">
+        <h3>Juegos Disponibles</h3>
+        <ul>
+          <li><a href="#simulacion-phishing" class="nav-link">Simulación - Phishing</a></li>
+          <li><a href="#ahorcado-malware" class="nav-link">Ahorcado - Malware</a></li>
+          <li><a href="#memoria-vulnerabilidades" class="nav-link">Memoria - Vulnerabilidades</a></li>
+          <li><a href="#quiz-datos" class="nav-link">Quiz Rápido - Datos</a></li>
+        </ul>
+      </div>
+
+      <div class="content-main">
+
+
+        <!-- JUEGO 1: SIMULACIÓN INTERACTIVA - PHISHING -->
+        <article id="simulacion-phishing" class="content-section juego-section">
+          <h2><i class="fas fa-envelope"></i> Simulación Interactiva - Identificación de Phishing</h2>
+          <p>Analiza estos correos electrónicos y decide cuáles son legítimos y cuáles son intentos de phishing.</p>
+          
+          <div class="juego-container">
+            <div class="juego-header">
+              <div class="juego-info">
+                <h3>Simulación de Phishing</h3>
+                <p>Correo <span id="correo-actual">1</span> de <span id="total-correos">5</span></p>
+              </div>
+              <div class="juego-stats">
+                <div class="stat-item">
+                  <span class="stat-label">Aciertos:</span>
+                  <span class="stat-value" id="aciertos-phishing">0</span>
+                </div>
+                <div class="stat-item">
+                  <span class="stat-label">Fallos:</span>
+                  <span class="stat-value" id="fallos-phishing">0</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="simulacion-container">
+              <div class="correo-simulado" id="correo-simulado">
+                <!-- El correo se generará con JavaScript -->
+              </div>
+              
+              <div class="decision-container">
+                <h4>¿Este correo es legítimo o es phishing?</h4>
+                <div class="decision-buttons">
+                  <button class="btn-decision btn-legitimo" data-decision="legitimo">
+                    <i class="fas fa-check-circle"></i> Legítimo
+                  </button>
+                  <button class="btn-decision btn-phishing" data-decision="phishing">
+                    <i class="fas fa-exclamation-triangle"></i> Phishing
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <div class="feedback-container" id="feedback-phishing" style="display: none;">
+              <div class="feedback-card" id="feedback-card">
+                <!-- El feedback se generará con JavaScript -->
+              </div>
+              <button class="btn-primary" id="siguiente-correo">
+                <i class="fas fa-arrow-right"></i> Siguiente Correo
+              </button>
+            </div>
+
+            <div class="juego-resultado" id="resultado-phishing" style="display: none;">
+              <div class="resultado-card">
+                <i class="fas fa-chart-bar"></i>
+                <h3>Resultados Finales</h3>
+                <div class="puntuacion-final">
+                  <div class="puntuacion-item">
+                    <span class="puntuacion-label">Aciertos:</span>
+                    <span class="puntuacion-valor" id="final-aciertos">0</span>
+                  </div>
+                  <div class="puntuacion-item">
+                    <span class="puntuacion-label">Fallos:</span>
+                    <span class="puntuacion-valor" id="final-fallos">0</span>
+                  </div>
+                  <div class="puntuacion-item">
+                    <span class="puntuacion-label">Porcentaje:</span>
+                    <span class="puntuacion-valor" id="porcentaje-acierto">0%</span>
+                  </div>
+                </div>
+                <div class="nivel-resultado" id="nivel-phishing">
+                  <!-- El nivel se determinará con JavaScript -->
+                </div>
+                <button id="reintentar-phishing" class="btn-primary">
+                  <i class="fas fa-redo"></i> Reintentar
+                </button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- JUEGO 2: AHORCADO - MALWARE -->
+        <article id="ahorcado-malware" class="content-section juego-section">
+          <h2><i class="fas fa-skull"></i> Ahorcado - Tipos de Malware</h2>
+          <p>Adivina la palabra relacionada con tipos de malware antes de que se complete el ahorcado.</p>
+          
+          <div class="juego-container">
+            <div class="juego-header">
+              <div class="juego-info">
+                <h3>El Ahorcado del Malware</h3>
+                <p>Vidas restantes: <span id="vidas-ahorcado">6</span></p>
+              </div>
+              <div class="juego-stats">
+                <div class="stat-item">
+                  <span class="stat-label">Palabra:</span>
+                  <span class="stat-value" id="longitud-palabra">0</span> letras
+                </div>
+                <div class="stat-item">
+                  <span class="stat-label">Pista:</span>
+                  <span class="stat-value" id="categoria-palabra">-</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="ahorcado-container">
+              <div class="ahorcado-dibujo">
+                <div class="horca">
+                  <div class="base"></div>
+                  <div class="poste"></div>
+                  <div class="travesano"></div>
+                  <div class="cuerda"></div>
+                  <div class="cabeza" id="cabeza"></div>
+                  <div class="cuerpo" id="cuerpo"></div>
+                  <div class="brazo-izquierdo" id="brazo-izquierdo"></div>
+                  <div class="brazo-derecho" id="brazo-derecho"></div>
+                  <div class="pierna-izquierda" id="pierna-izquierda"></div>
+                  <div class="pierna-derecha" id="pierna-derecha"></div>
+                </div>
+              </div>
+              
+              <div class="palabra-container">
+                <div class="palabra-oculta" id="palabra-oculta">
+                  <!-- La palabra oculta se generará con JavaScript -->
+                </div>
+              </div>
+            </div>
+
+            <div class="teclado-container">
+              <div class="teclado" id="teclado">
+                <!-- El teclado se generará con JavaScript -->
+              </div>
+            </div>
+
+            <div class="pista-container">
+              <div class="pista-ahorcado" id="pista-ahorcado">
+                <!-- La pista se generará con JavaScript -->
+              </div>
+            </div>
+
+            <div class="juego-resultado" id="resultado-ahorcado" style="display: none;">
+              <div class="resultado-card">
+                <i class="fas fa-trophy" id="icono-resultado-ahorcado"></i>
+                <h3 id="titulo-resultado-ahorcado">¡Felicidades!</h3>
+                <p id="mensaje-resultado-ahorcado">Has adivinado la palabra correctamente.</p>
+                <div class="palabra-revelada">
+                  La palabra era: <strong id="palabra-revelada">-</strong>
+                </div>
+                <div class="definicion-resultado" id="definicion-ahorcado">
+                  <!-- La definición se mostrará aquí -->
+                </div>
+                <button id="nueva-palabra" class="btn-primary">
+                  <i class="fas fa-redo"></i> Nueva Palabra
+                </button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- JUEGO 3: MEMORIA - VULNERABILIDADES -->
+        <article id="memoria-vulnerabilidades" class="content-section juego-section">
+          <h2><i class="fas fa-brain"></i> Juego de Memoria - Vulnerabilidades y Exposiciones</h2>
+          <p>Encuentra las parejas de vulnerabilidades y sus soluciones correspondientes.</p>
+          
+          <div class="juego-container">
+            <div class="juego-header">
+              <div class="juego-info">
+                <h3>Memoria de Seguridad</h3>
+                <p>Parejas encontradas: <span id="parejas-encontradas">0</span>/<span id="total-parejas">8</span></p>
+              </div>
+              <div class="juego-stats">
+                <div class="stat-item">
+                  <span class="stat-label">Movimientos:</span>
+                  <span class="stat-value" id="movimientos-memoria">0</span>
+                </div>
+                <div class="stat-item">
+                  <span class="stat-label">Tiempo:</span>
+                  <span class="stat-value" id="tiempo-memoria">0</span>s
+                </div>
+              </div>
+            </div>
+
+            <div class="memoria-container">
+              <div class="tablero-memoria" id="tablero-memoria">
+                <!-- Las cartas se generarán con JavaScript -->
+              </div>
+            </div>
+
+            <div class="juego-resultado" id="resultado-memoria" style="display: none;">
+              <div class="resultado-card">
+                <i class="fas fa-medal"></i>
+                <h3>¡Juego Completado!</h3>
+                <div class="estadisticas-finales">
+                  <div class="estadistica-item">
+                    <span class="estadistica-label">Movimientos:</span>
+                    <span class="estadistica-valor" id="final-movimientos">0</span>
+                  </div>
+                  <div class="estadistica-item">
+                    <span class="estadistica-label">Tiempo:</span>
+                    <span class="estadistica-valor" id="final-tiempo">0</span> segundos
+                  </div>
+                  <div class="estadistica-item">
+                    <span class="estadistica-label">Eficiencia:</span>
+                    <span class="estadistica-valor" id="eficiencia-memoria">0%</span>
+                  </div>
+                </div>
+                <div class="rango-memoria" id="rango-memoria">
+                  <!-- El rango se determinará con JavaScript -->
+                </div>
+                <button id="jugar-otra-vez-memoria" class="btn-primary">
+                  <i class="fas fa-redo"></i> Jugar Otra Vez
+                </button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- JUEGO 4: QUIZ RÁPIDO - PROTECCIÓN DE DATOS -->
+        <article id="quiz-datos" class="content-section juego-section">
+          <h2><i class="fas fa-bolt"></i> Quiz Rápido - Protección de Datos Personales</h2>
+          <p>Responde las preguntas lo más rápido posible. ¡Cada segundo cuenta!</p>
+          
+          <div class="juego-container">
+            <div class="juego-header">
+              <div class="juego-info">
+                <h3>Quiz Contra Reloj</h3>
+                <p>Tiempo: <span id="tiempo-quiz">60</span>s</p>
+              </div>
+              <div class="juego-stats">
+                <div class="stat-item">
+                  <span class="stat-label">Pregunta:</span>
+                  <span class="stat-value" id="pregunta-actual">1</span>/<span id="total-preguntas">10</span>
+                </div>
+                <div class="stat-item">
+                  <span class="stat-label">Puntuación:</span>
+                  <span class="stat-value" id="puntuacion-quiz">0</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="quiz-container">
+              <div class="pregunta-container" id="pregunta-container">
+                <div class="pregunta-header">
+                  <h3 id="texto-pregunta">¿Cuál es la longitud mínima recomendada para una contraseña segura?</h3>
+                </div>
+                <div class="opciones-container" id="opciones-container">
+                  <!-- Las opciones se generarán con JavaScript -->
+                </div>
+              </div>
+
+              <div class="progreso-quiz">
+                <div class="barra-progreso">
+                  <div class="progreso-fill" id="progreso-quiz"></div>
+                </div>
+                <div class="contador-tiempo">
+                  <i class="fas fa-clock"></i>
+                  <span id="contador-tiempo">60</span>s
+                </div>
+              </div>
+            </div>
+
+            <div class="juego-resultado" id="resultado-quiz" style="display: none;">
+              <div class="resultado-card">
+                <i class="fas fa-stopwatch"></i>
+                <h3>Quiz Completado</h3>
+                <div class="puntuacion-final">
+                  <div class="puntuacion-item grande">
+                    <span class="puntuacion-valor" id="puntuacion-final">0</span>
+                    <span class="puntuacion-label">puntos</span>
+                  </div>
+                </div>
+                <div class="desglose-puntuacion">
+                  <div class="desglose-item">
+                    <span class="desglose-label">Respuestas correctas:</span>
+                    <span class="desglose-valor" id="correctas-quiz">0</span>/10
+                  </div>
+                  <div class="desglose-item">
+                    <span class="desglose-label">Tiempo restante:</span>
+                    <span class="desglose-valor" id="tiempo-restante-quiz">0</span>s
+                  </div>
+                  <div class="desglose-item">
+                    <span class="desglose-label">Bonificación por tiempo:</span>
+                    <span class="desglose-valor" id="bonificacion-quiz">0</span> puntos
+                  </div>
+                </div>
+                <div class="nivel-quiz" id="nivel-quiz">
+                  <!-- El nivel se determinará con JavaScript -->
+                </div>
+                <button id="reintentar-quiz" class="btn-primary">
+                  <i class="fas fa-redo"></i> Intentar Nuevamente
+                </button>
+              </div>
+            </div>
+
+
+              
+          </div>
+        </article>
+        
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="index.html" class="footer-logo">
+          <i class="fas fa-shield-alt"></i>
+          Ciber<span>Escudo</span>
+        </a>
+        <p>Tu aliado en seguridad digital. Aprende a protegerte en el mundo digital con nuestra web educativa.</p>
+        <div class="social-links">
+          <a href="https://www.instagram.com/juqnseb/"><i class="fab fa-instagram"></i></a>
+        </div>
+      </div>
+
+      <div>
+        <h3>Enlaces Rápidos</h3>
+        <ul class="footer-links">
+          <li><a href="index.html#sobre">Planteamiento</a></li>
+          <li><a href="index.html#modulos">Módulos</a></li>
+          <li><a href="index.html#evaluacion">Evaluación</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; 2025 Ciber‑Escudo Diario — Seguridad Digital. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <script src="juego.js"></script>
+</body>
+</html>
